@@ -41,7 +41,7 @@ Below, there is an example showing how to include the `ID_TOKEN` in the http gpm
 curl --header "Content-Type: application/json" \
      --header "Authorization: Bearer <ID_TOKEN>" \
      --request GET \
-     --url "https://unep-gpml.akvotest.org/api/country-group"
+     --url "https://digital.gpmarinelitter.org/api/country-group"
 
 ```
 
