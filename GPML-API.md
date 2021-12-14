@@ -40,7 +40,7 @@ Pay attention to the `expires_in` value too. In this previous example response, 
 The `ID_TOKEN` is the token that should be used in the `Authorization` header. 
 
 Below, there is an example showing how to include the `ID_TOKEN` in the http gpml-api call to fetch a list of approved stakeholders.
-```
+```sh
 curl --header "Content-Type: application/json" \
      --header "Authorization: Bearer <ID_TOKEN>" \
      --request GET \
